@@ -1,4 +1,3 @@
-```markdown
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=23&pause=1100&color=38BDF8&center=true&vCenter=true&width=950&lines=Full-Stack+Software+Engineer;Go+%26+PostgreSQL+Backends+%7C+React+%26+TypeScript+Frontends;APIs+%7C+Transaction+Systems+%7C+Fintech+%7C+Blockchain+Integrations"
@@ -206,4 +205,3 @@ I'm interested in junior and early-career Full-Stack Software Engineer opportuni
     />
   </a>
 </p>
-```
