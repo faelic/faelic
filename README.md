@@ -22,7 +22,7 @@
 
 ---
 
-## 👨🏽‍💻 About Me
+## About Me
 
 I'm a full-stack software engineer working across Go backends and React/TypeScript frontends.
 
@@ -34,7 +34,7 @@ My current direction is full-stack software engineering with a strong focus on G
 
 ---
 
-## 💼 Professional Work
+## Professional Work
 
 ### [Policy.ng](https://policy.ng) — Frontend Developer Intern at Flamong
 
@@ -51,9 +51,9 @@ My contributions include:
 
 ---
 
-## 🚀 Selected Engineering Projects
+## Selected Engineering Projects
 
-### 💸 [Monierave](https://github.com/faelic/monierave)
+### [Monierave](https://github.com/faelic/monierave)
 
 **A Go backend for account and money-transfer workflows.**
 
@@ -70,7 +70,7 @@ Monierave explores what happens beyond a basic transfer request: keeping balance
 
 ---
 
-### 🪣 [BucketFlow](https://github.com/faelic/bucketflow)
+### [BucketFlow](https://github.com/faelic/bucketflow)
 
 **A stablecoin income-allocation product for freelancers and independent workers.**
 
@@ -87,42 +87,7 @@ BucketFlow distributes incoming USDC payments across configurable financial buck
 
 ---
 
-### 🛡️ [Approval Cleanup](https://github.com/faelic/approval-cleanup)
-
-**A wallet-permission utility for reviewing and managing ERC-20 token approvals.**
-
-Approval Cleanup helps users understand which applications still have permission to move their tokens and gives them a clearer way to review, update, or revoke those permissions.
-
-- Scans ERC-20 approval events in RPC-friendly chunks.
-- Reconstructs token-and-spender relationships and checks their current allowance state.
-- Converts raw permission and transaction data into reviewable risk information.
-- Supports approval creation, modification, and revocation with clear transaction states.
-
-**Stack:** Next.js · React · TypeScript · Alchemy · Ethers.js · Hardhat · OpenZeppelin
-
-**Engineering focus:** External data integration · Event processing · State reconstruction · Permission management · Security-sensitive transactions
-
----
-
-## 📂 More Projects
-
-### 🔎 [Sepolia Block Explorer](https://github.com/faelic/sepolia-blockexplorer)
-
-A React-based blockchain explorer for searching and inspecting blocks, transactions, receipts, and wallet activity through Alchemy and Ethereum RPC data.
-
-**Stack:** React · JavaScript · Alchemy SDK · Ethereum RPC
-
----
-
-### 🪙 [Crypto Market REPL](https://github.com/faelic/crypto-market-repl)
-
-A command-line REPL for retrieving and inspecting cryptocurrency market data while exploring HTTP clients, JSON parsing, command handling, input validation, and modular Go project structure.
-
-**Stack:** Go · REST APIs · JSON · CLI
-
----
-
-## 🛠 Tech Stack
+## Tech Stack
 
 <p align="left">
   <img
@@ -135,24 +100,11 @@ A command-line REPL for retrieving and inspecting cryptocurrency market data whi
     alt="Backend, data, and developer tools"
   />
 </p>
-
-**Languages:** Go · TypeScript · JavaScript · Solidity
-
-**Backend & APIs:** Gin · REST APIs · JWT · Asynq · Background Jobs · API Validation
-
-**Databases & Data:** PostgreSQL · SQL · SQLC · pgx · Redis · JSON
-
-**Frontend:** React · Next.js · Vite · HTML5 · CSS3 · Tailwind CSS · TanStack Query · React Hook Form · Zod · Radix UI
-
-**Testing & Tools:** Go Testing · Vitest · Docker · Git · GitHub · npm · VS Code
-
-**Blockchain:** Ethereum · Solidity · Foundry · Hardhat · wagmi · viem · Ethers.js · Alchemy
-
 ---
 
-## 🎯 Current Focus
+## Current Focus
 
-- Building reliable Go services backed by PostgreSQL.
+- Building reliable Go services.
 - Deepening my knowledge of API design, database transactions, concurrency, and system design.
 - Improving project testing, deployment, observability, and technical documentation.
 - Building end-to-end products that connect backend workflows to clear user experiences.
@@ -163,16 +115,20 @@ A command-line REPL for retrieving and inspecting cryptocurrency market data whi
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=faelic&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github"
-    alt="Favour Ututu's GitHub contribution statistics"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=faelic&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
-    alt="Languages used across Favour Ututu's public GitHub repositories"
-  />
+  <a href="https://github.com/faelic">
+    <img
+      height="170"
+      src="https://github-stats-extended.vercel.app/api?username=faelic&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github"
+      alt="Favour Ututu's GitHub statistics"
+    />
+  </a>
+  <a href="https://github.com/faelic?tab=repositories">
+    <img
+      height="170"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=faelic&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;langs_count=8&amp;card_width=320"
+      alt="Languages used across Favour Ututu's public repositories"
+    />
+  </a>
 </p>
 
 <p align="center">
