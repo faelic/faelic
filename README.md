@@ -22,15 +22,17 @@
 
 ---
 
-## About Me
+## 👨🏽‍💻 About Me
 
-I'm a full-stack software engineer working across Go backends and React/TypeScript frontends.
+I'm a full-stack software engineer who enjoys working across backends and frontends, especially where both sides need to come together to make a product feel complete.
 
-At Flamong, I contribute to Policy.ng, a civic-tech platform that makes Nigerian policy information easier to discover and understand. My work spans public-facing experiences, authenticated administrative workflows, REST API integration, form validation, reusable interface architecture, and frontend testing.
+That end-to-end mindset shaped my work at Flamong, where I contributed to Policy.ng, a civic-tech platform that makes Nigerian policy information easier to discover and understand. I worked across public-facing experiences and authenticated administrative workflows, integrating REST APIs, building reusable interface and form patterns, and testing important frontend flows.
 
-Outside professional work, I build transaction-oriented and blockchain-connected applications. My projects explore reliable money movement, PostgreSQL-backed APIs, background processing, financial allocation rules, permission management, event processing, and frontend synchronization with external systems.
+Working on a real product also deepened my curiosity about the systems behind the interface. Outside professional work, I use personal projects as a space to explore different kinds of software problems and expand beyond what I already know. So far, that has led me to build transaction-oriented backends, blockchain-connected applications, APIs, CLI tools, and data-driven interfaces while working through challenges such as reliable money movement, background processing, financial rules, permission management, event processing, and state synchronization. These projects reflect where my interests have taken me so far, not the limits of what I want to build.
 
-My current direction is full-stack software engineering with a strong focus on Go backend development.
+Each project is also an opportunity to examine how I build. I enjoy taking on unfamiliar problems, learning from feedback, questioning earlier decisions, and improving my approach as I gain a better understanding of the problem. I remain open to new ideas, better methods, and opportunities to learn from other engineers.
+
+That combination of building across the stack and continuously improving my engineering approach is shaping my current direction: full-stack software engineering with a strong focus on backend development.
 
 ---
 
@@ -100,7 +102,6 @@ BucketFlow distributes incoming USDC payments across configurable financial buck
     alt="Backend, data, and developer tools"
   />
 </p>
----
 
 ## Current Focus
 
@@ -131,15 +132,11 @@ BucketFlow distributes incoming USDC payments across configurable financial buck
   </a>
 </p>
 
-<p align="center">
-  <sub>Language statistics reflect public repository composition, not overall proficiency.</sub>
-</p>
-
 ---
 
 ## 🤝 Connect With Me
 
-I'm interested in junior and early-career Full-Stack Software Engineer opportunities where I can contribute across backend APIs, data systems, and user-facing products.
+I'm interested in Full-Stack Software Engineer opportunities where I can contribute across backend APIs, data systems, and user-facing products.
 
 <p align="left">
   <a href="https://github.com/faelic">
