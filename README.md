@@ -5,7 +5,7 @@
   />
 </p><h1 align="center">Hi, I'm Favour Ututu 👋</h1><p align="center">
   <strong>Full-Stack Software Engineer | AI Engineer</strong><br />
-  Building software across web, mobile, backend systems and AI.
+  Building web applications, reliable backend systems and AI-powered products.
 </p><p align="center">
   <a href="https://favourututu.com">Portfolio</a>
   •
@@ -14,32 +14,21 @@
   <a href="mailto:ututufavour7@gmail.com">Email</a>
   •
   <a href="https://github.com/faelic?tab=repositories">Repositories</a>
-</p>👨🏽‍💻 About Me
-I'm a software engineer with a background in mobile and frontend development. These days, I build full-stack products, backend services and AI applications. I'm particularly interested in reliable systems, AI evaluation and security.
+</p><hr /><h2>👨🏽‍💻 About Me</h2>I'm a software engineer working across frontend development, backend systems and AI applications. I build with Python, Go, React and TypeScript, with an interest in system reliability, AI evaluation and security.
 
 I'm currently exploring agentic AI, machine learning and how to build AI systems that can be tested and trusted.
-Selected Projects
-- Portfolio AI Assistant — Python-powered RAG assistant with a 94-case evaluation suite for retrieval and response quality. Try it live.
+<hr /><h2>Selected Projects</h2>- Portfolio AI Assistant — Python-powered RAG assistant with a 94-case evaluation suite for retrieval and response quality. Try it live.
 - Monierave — Go and PostgreSQL backend exploring reliable money movement, double-entry ledgers and transaction integrity.
 - BucketFlow — Full-stack application for distributing stablecoin income across configurable financial buckets.
 - BlockScan Explorer — React-based Ethereum explorer for blocks, transactions and wallets.
 - Policy.ng — Contributed to the public-facing and administrative interfaces of a civic-tech platform.
-Tech Stack
-<p align="left">
-  <img
-    src="https://skillicons.dev/icons?i=python,go,ts,js,html,css,react,nextjs,tailwind,vite,kotlin,java,dart,flutter,solidity&perline=8"
-    alt="Programming languages, web, mobile and blockchain technologies"
-  />
-  <br />
-  <img
-    src="https://skillicons.dev/icons?i=fastapi,postgres,redis,pytorch,sklearn,docker,git,github,vscode&perline=8"
-    alt="Backend, data, machine learning and developer tools"
-  />
+<hr /><h2>Tech Stack</h2><p align="center">
+  <img width="250" src="https://skillicons.dev/icons?i=python,go,ts,js,html,css,react,nextjs,tailwind,vite&amp;perline=5" alt="Python, Go, TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS and Vite" />
+  <img width="250" src="https://skillicons.dev/icons?i=fastapi,postgres,redis,pytorch,sklearn,solidity,docker,git,github,vscode&amp;perline=5" alt="FastAPI, PostgreSQL, Redis, PyTorch, scikit-learn, Solidity, Docker, Git, GitHub and VS Code" />
 </p>AI: RAG · Embeddings · Vector search · LLM evaluation · Benchmarking · PyTorch · scikit-learn
 
-Engineering: REST APIs · System design · Automated testing · Mobile development · Application security
-📊 GitHub Stats
-<p align="center">
+Engineering: REST APIs · System design · Automated testing · Application security
+<hr /><h2>📊 GitHub Stats</h2><p align="center">
   <a href="https://github.com/faelic">
     <img
       height="170"
@@ -62,7 +51,7 @@ Engineering: REST APIs · System design · Automated testing · Mobile developme
       alt="Favour Ututu's GitHub contribution activity graph"
     />
   </a>
-</p>🤝 Connect With Me
+</p><hr /><h2>🤝 Connect With Me</h2>
 Open to software engineering and AI opportunities worldwide.
 <p align="left">
   <a href="https://github.com/faelic">
