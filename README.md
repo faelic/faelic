@@ -17,15 +17,17 @@
 </p><hr /><h2>👨🏽‍💻 About Me</h2>I'm a software engineer working across frontend development, backend systems and AI applications. I build with Python, Go, React and TypeScript, with an interest in system reliability, AI evaluation and security.
 
 I'm currently exploring agentic AI, machine learning and how to build AI systems that can be tested and trusted.
-<hr /><h2>Selected Projects</h2>- Portfolio AI Assistant — Python-powered RAG assistant with a 94-case evaluation suite for retrieval and response quality. Try it live.
-- Monierave — Go and PostgreSQL backend exploring reliable money movement, double-entry ledgers and transaction integrity.
-- BucketFlow — Full-stack application for distributing stablecoin income across configurable financial buckets.
-- BlockScan Explorer — React-based Ethereum explorer for blocks, transactions and wallets.
-- Policy.ng — Contributed to the public-facing and administrative interfaces of a civic-tech platform.
-<hr /><h2>Tech Stack</h2><p align="center">
+<hr /><h2>Selected Projects</h2><ul>
+  <li><strong><a href="https://github.com/faelic/portfolio">Portfolio AI Assistant</a></strong> — Python-powered RAG assistant with a 94-case evaluation suite for retrieval and response quality. <a href="https://favourututu.com">Try it live</a>.</li>
+  <li><strong><a href="https://github.com/faelic/monierave">Monierave</a></strong> — Go and PostgreSQL backend exploring reliable money movement, double-entry ledgers and transaction integrity.</li>
+  <li><strong><a href="https://github.com/faelic/bucketflow">BucketFlow</a></strong> — Full-stack application for distributing stablecoin income across configurable financial buckets.</li>
+  <li><strong><a href="https://github.com/faelic/sepolia-blockexplorer">BlockScan Explorer</a></strong> — React-based Ethereum explorer for blocks, transactions and wallets.</li>
+  <li><strong><a href="https://policy.ng">Policy.ng</a></strong> — Contributed to the public-facing and administrative interfaces of a civic-tech platform.</li>
+</ul><hr /><h2>Tech Stack</h2><p align="center">
   <img width="250" src="https://skillicons.dev/icons?i=python,go,ts,js,html,css,react,nextjs,tailwind,vite&amp;perline=5" alt="Python, Go, TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS and Vite" />
   <img width="250" src="https://skillicons.dev/icons?i=fastapi,postgres,redis,pytorch,sklearn,solidity,docker,git,github,vscode&amp;perline=5" alt="FastAPI, PostgreSQL, Redis, PyTorch, scikit-learn, Solidity, Docker, Git, GitHub and VS Code" />
-</p>AI: RAG · Embeddings · Vector search · LLM evaluation · Benchmarking · PyTorch · scikit-learn
+</p>
+AI: RAG · Embeddings · Vector search · LLM evaluation · Benchmarking · PyTorch · scikit-learn
 
 Engineering: REST APIs · System design · Automated testing · Application security
 <hr /><h2>📊 GitHub Stats</h2><p align="center">
